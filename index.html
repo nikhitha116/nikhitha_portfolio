@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikhithaa Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* PARTICLE BACKGROUND */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 25px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 40px;
+}
+
+/* CARDS */
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* SKILLS */
+.bar {
+    background: #1e293b;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.fill {
+    height: 10px;
+    background: #38bdf8;
+    border-radius: 20px;
+}
+
+/* PROJECT DETAILS (NEW) */
+.details {
+    display: none;
+    margin-top: 15px;
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+    <h2>Nikhitha</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hello, I'm <span>Nikhitha</span></h1>
+    <p>Aspiring Full Stack Java Developer</p>
+    <a href="https://drive.google.com/file/d/1x7kyyJa-j2f0ECbTrPUZL4UCii2oMStt/view?usp=sharing" class="btn">Download Resume</a>
+    <a href="https://github.com/nikhitha116" class="btn">GitHub</a>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>I am a CSE student passionate about building modern web applications and solving real-world problems. I have experience in Java and web technologies and enjoy creating efficient, user-friendly solutions while continuously learning and improving my skills.</p>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+<p>B.Tech - CSE (2022–2025)</p>
+<p>Christu Jyothi Institute of Technology and Science | JNTUH</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<p>Java</p>
+<div class="bar"><div class="fill" style="width:70%"></div></div>
+
+<p>Python</p>
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+
+<p>JavaScript</p>
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+
+<p>HTML/CSS</p>
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+
+<p>SQL</p>
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<!-- PROJECT 1 -->
+<div class="card">
+    <h3>Fraudlent Detection In Banking Using Machine Learning Techniques</h3>
+    
+
+    <button class="btn" onclick="toggleDetails('p1')">View Details</button>
+
+    <div id="p1" class="details">
+        <p><b>Technologies:</b> Python, Machine Learning, Pandas, NumPy</p>
+        <p><b>Description:</b> This project implements a machine learning-based fraud detection system that analyzes transactional data to identify suspicious activities. It involves data preprocessing, handling imbalanced datasets, and extracting relevant features such as transaction amount, time, and user behavior. Classification algorithms are used to predict whether a transaction is legitimate or fraudulent. The system enhances accuracy in fraud detection and helps minimize financial risks by detecting anomalies in real time.</p>
+    </div>
+</div>
+
+<!-- PROJECT 2 -->
+<div class="card">
+    <h3>Gamified Student Assessment System With Real-Time Feedback</h3>
+    
+
+    <button class="btn" onclick="toggleDetails('p2')">View Details</button>
+
+    <div id="p2" class="details">
+        <p><b>Technologies:</b> HTML, CSS, JavaScript,Java, MySQL</p>
+        <p><b>Description:</b> This project is a gamified assessment platform that evaluates student performance through interactive quizzes and provides real-time feedback. It incorporates gamification elements such as points, levels, and rewards to increase user engagement. The system processes student responses instantly, analyzes performance, and generates feedback dynamically. It uses a structured backend and database to manage user data, assessment results, and progress tracking, ensuring an efficient and scalable solution for modern e-learning environments.</p>
+    </div>
+</div>
+
+</section>
+
+<section id="achievements">
+<h2>Achievements</h2>
+<div class="card">
+<p>✔ Completed Power BI Workshop</p>
+<p>✔ Academic Project on Fraud Detection</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Email: nikhithamanthuri058@gmail.com</p>
+<a href = "https://www.linkedin.com/in/manthuri-nikhitha-03153232b/">Linkedin</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Nikhithaa | Portfolio</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    size: { value: 3 },
+    move: { speed: 2 },
+    line_linked: { enable: true }
+  }
+});
+
+/* TOGGLE FUNCTION */
+function toggleDetails(id) {
+    var x = document.getElementById(id);
+    if (x.style.display === "block") {
+        x.style.display = "none";
+    } else {
+        x.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
